@@ -5,7 +5,7 @@ PostgreSQL поднимается автоматически через testcont
 
 ## Требования
 
-- Go 1.21+
+- Go 1.25+
 - Docker (для testcontainers)
 
 ## Запуск
